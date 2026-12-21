@@ -2,7 +2,7 @@
 
 A browser-based personal finance tracker built for students to record pocket money received and daily expenses, understand spending categories, and stay on pace towards a dated savings goal. Built for the **IAIB 2026 Build-A-Thon**.
 
-**Live demo:** https://deploy-project-a4ef13.netlify.app
+**Live demo:** https://moneywise-3854.ai.studio/
 
 AI disclosure: AI tools (including OpenCode, Google Antigravity, Google Gemini / AI Studio, GitHub Copilot, Claude by Anthropic, and ChatGPT) were used to help build, plan, review, and polish this app.
 
