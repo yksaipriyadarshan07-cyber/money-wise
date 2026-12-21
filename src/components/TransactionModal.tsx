@@ -7,7 +7,7 @@ import {
   type Transaction,
   type TransactionType,
 } from '../types/finance';
-import { getTodayString, isValidCalendarDate } from '../utils/dates';
+import { diffCalendarDays, getTodayString, isValidCalendarDate } from '../utils/dates';
 
 interface TransactionModalProps {
   open: boolean;
@@ -83,6 +83,8 @@ export function TransactionModal({ open, editing, onClose, onSave }: Transaction
       const year = Number(trimmedDate.slice(0, 4));
       if (year < 2000 || year > 2100) {
         nextErrors.date = 'Please enter a year between 2000 and 2100.';
+      } else if (diffCalendarDays(getTodayString(), trimmedDate) > 366) {
+        nextErrors.date = 'That date is too far in the future.';
       }
     }
 

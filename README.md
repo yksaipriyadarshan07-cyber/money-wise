@@ -2,6 +2,10 @@
 
 A browser-based personal finance tracker built for students to record pocket money received and daily expenses, understand spending categories, and stay on pace towards a dated savings goal. Built for the **IAIB 2026 Build-A-Thon**.
 
+**Live demo:** https://deploy-project-a4ef13.netlify.app
+
+AI disclosure: AI tools (including OpenCode, Google Antigravity, Google Gemini / AI Studio, GitHub Copilot, Claude by Anthropic, and ChatGPT) were used to help build, plan, review, and polish this app.
+
 No login, account, or backend server is required — all entries and goals persist locally inside the browser via `localStorage`.
 
 ## Features Implemented (F1–F6 + Bonus)
@@ -19,6 +23,14 @@ No login, account, or backend server is required — all entries and goals persi
 - **Optional bonuses included**: Monthly spending budget bar, no-spend streak detection, and automatic savings milestones/badges.
 - **Interactive 3D experience**: Real-time Three.js studio backdrop featuring a multi-part obsidian & gold vault sculpture, procedurally textured embossed Rupee (`₹`) coins, floating luminous particles, dynamic cursor-responsive lighting, soft shadows, post-processing bloom (`EffectComposer` + `UnrealBloomPass`), and a desktop magnetic custom cursor.
 
+## Screenshots
+
+![MoneyWise Overview Dashboard](docs/dashboard.png)
+
+![MoneyWise Transaction History](docs/history.png)
+
+![MoneyWise Mobile Overview](docs/mobile.png)
+
 ## Tech Stack & Libraries Used
 
 - **React 19** + **TypeScript** + **Vite**
@@ -28,6 +40,9 @@ No login, account, or backend server is required — all entries and goals persi
 - **Lucide React** (UI icons)
 - **Google Fonts**: `Outfit`, `DM Sans`, and `JetBrains Mono`
 - Browser **`localStorage`** for private offline-capable persistence
+- **Netlify** (hosting)
+- **Google Antigravity** (AI coding agent used for fixes)
+- **Playwright** (only used to capture screenshots, not a project dependency)
 
 ## Running Locally
 
